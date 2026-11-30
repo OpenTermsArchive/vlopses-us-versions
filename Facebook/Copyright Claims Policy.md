@@ -552,9 +552,9 @@ Related Articles
 
 [What are trademarks and what they protect](https://www.facebook.com/help/1378807958858854/?helpref=related_articles)
 
-[Trademark](https://www.facebook.com/help/507663689427413/?helpref=related_articles)
+[Does a trademark need to be registered to be protected?](https://www.facebook.com/help/1430594943641002/?helpref=related_articles)
 
-[What is the difference between a trademark registration and a business registration?](https://www.facebook.com/help/1378621128898663/?helpref=related_articles)
+[Trademark](https://www.facebook.com/help/507663689427413/?helpref=related_articles)
 
 Related Articles
 
@@ -570,11 +570,11 @@ Related Articles
 
 * * *](https://www.facebook.com/help/1378807958858854/?helpref=related_articles)
 
-[Trademark
+[Does a trademark need to be registered to be protected?
 
-* * *](https://www.facebook.com/help/507663689427413/?helpref=related_articles)
+* * *](https://www.facebook.com/help/1430594943641002/?helpref=related_articles)
 
-[What is the difference between a trademark registration and a business registration?](https://www.facebook.com/help/1378621128898663/?helpref=related_articles)
+[Trademark](https://www.facebook.com/help/507663689427413/?helpref=related_articles)
 
 Other ways to get help
 ----------------------
@@ -1022,7 +1022,9 @@ How do I report a Facebook username?
 
 What is Facebook trademark infringement?
 
-How do I contact the username owner?
+How do I contact a Facebook user?
+
+What are Facebook username rules?
 
 I have a different question
 
@@ -1934,11 +1936,13 @@ About how long copyright protection lasts
 
 Copy link
 
-What is copyright protection?
+When does copyright expire?
 
 What is the public domain?
 
-How long does copyright last?
+How do copyright terms vary?
+
+Can I use public domain works?
 
 I have a different question
 
