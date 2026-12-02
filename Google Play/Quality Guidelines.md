@@ -125,7 +125,7 @@ Make sure to provide accurate responses to the content rating questionnaire. If 
 
 Follow these steps to take the rating questionnaire. It’s critical to provide complete and accurate responses to every question.
 
-1.  Open Google Play Console and go to the [**App content**](https://play.google.com/console/app/app-content/summary) page (**Policy** > **App content)**.
+1.  Open Google Play Console and go to the [**App content**](https://play.google.com/console/app/app-content/summary) page (**Monitor and improve** > **Policy and programs** > **App content)**.
 2.  Click **Start**.
 3.  Review the information about the questionnaire and enter your email address.
     *   Your email address will be used for correspondence with [International Age Rating Coalition (IARC)](https://www.globalratings.com/).
