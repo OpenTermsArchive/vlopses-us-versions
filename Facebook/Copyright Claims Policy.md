@@ -1150,6 +1150,16 @@ What information do I need to include in a trademark report to Meta?
 
 Copy link
 
+What to include in a trademark report?
+
+How do I submit a trademark report?
+
+What is trademark infringement?
+
+What is intellectual property?
+
+I have a different question
+
 The fastest and easiest way to submit a report of trademark infringement to us is to [contact Facebook](https://www.facebook.com/help/191999230901156?helpref=faq_content). Whether you submit your report through our online form or another method, Meta needs the following information to be able to process your report:
 
 *   Your complete contact information (full name, mailing address and phone number)
@@ -1205,6 +1215,13 @@ Related Articles
 * * *](https://www.facebook.com/help/231463960277847/?helpref=related_articles)
 
 [Does a trademark need to be registered to be protected?](https://www.facebook.com/help/1430594943641002/?helpref=related_articles)
+
+Other ways to get help
+----------------------
+
+Chat with Meta AI support assistant
+
+Resolve issues, make changes and get support in real time
 
 - - -
 
@@ -2125,9 +2142,9 @@ Related Articles
 
 [About how long copyright protection lasts](https://www.facebook.com/help/697921770376427/?helpref=related_articles)
 
-[How do you know if you own the copyright in a work](https://www.facebook.com/help/1145592148881382/?helpref=related_articles)
-
 [Where can I learn more about copyright?](https://www.facebook.com/help/1796523567227660/?helpref=related_articles)
+
+[How do you know if you own the copyright in a work](https://www.facebook.com/help/1145592148881382/?helpref=related_articles)
 
 Related Articles
 
@@ -2143,11 +2160,11 @@ Related Articles
 
 * * *](https://www.facebook.com/help/697921770376427/?helpref=related_articles)
 
-[How do you know if you own the copyright in a work
+[Where can I learn more about copyright?
 
-* * *](https://www.facebook.com/help/1145592148881382/?helpref=related_articles)
+* * *](https://www.facebook.com/help/1796523567227660/?helpref=related_articles)
 
-[Where can I learn more about copyright?](https://www.facebook.com/help/1796523567227660/?helpref=related_articles)
+[How do you know if you own the copyright in a work](https://www.facebook.com/help/1145592148881382/?helpref=related_articles)
 
 Other ways to get help
 ----------------------
@@ -2268,7 +2285,7 @@ Related Articles
 
 [Ask to edit or remove a video you were in as a minor (Utah only)](https://www.facebook.com/help/1030666849167835/?helpref=related_articles)
 
-[Post or edit a video on your Facebook Page](https://www.facebook.com/help/569371393126980/?helpref=related_articles)
+[How to post or edit a video on your Facebook Page](https://www.facebook.com/help/569371393126980/?helpref=related_articles)
 
 Related Articles
 
@@ -2288,7 +2305,7 @@ Related Articles
 
 * * *](https://www.facebook.com/help/1030666849167835/?helpref=related_articles)
 
-[Post or edit a video on your Facebook Page](https://www.facebook.com/help/569371393126980/?helpref=related_articles)
+[How to post or edit a video on your Facebook Page](https://www.facebook.com/help/569371393126980/?helpref=related_articles)
 
 Other ways to get help
 ----------------------
@@ -2483,14 +2500,6 @@ How do I report copyright infringement on Facebook?
 
 Copy link
 
-How do I report copyright?
-
-How do I contact Facebook agent?
-
-What is copyright infringement?
-
-I have a different question
-
 If you believe content on Facebook is infringing on your copyright, you can take one or more of the following actions:
 
 *   You can report copyright infringement to us by [filling out this form](https://www.facebook.com/help/ipreporting/report/copyright).
@@ -2534,13 +2543,6 @@ Related Articles
 * * *](https://www.facebook.com/help/191999230901156/?helpref=related_articles)
 
 [How to retract an intellectual property report on Facebook](https://www.facebook.com/help/1206218382801108/?helpref=related_articles)
-
-Other ways to get help
-----------------------
-
-Chat with Meta AI support assistant
-
-Resolve issues, make changes and get support in real time
 
 - - -
 
