@@ -1872,6 +1872,14 @@ What rights do I have as a copyright owner?
 
 Copy link
 
+What are my copyright owner rights?
+
+What is copyright infringement?
+
+How do I grant copyright permission?
+
+I have a different question
+
 As a copyright owner, you have certain rights under the law. These include the right to stop others from copying or distributing your work, or from creating new works based on your work. Copyright infringement generally occurs when a person engages in one of these activities without the copyright owner’s permission.
 
 For example, when someone uploads your photo or video, they make a copy of that photo or video. The same is true if someone uses a song in the soundtrack to a video, even if they paid for a copy of that song on another service.
@@ -1910,6 +1918,13 @@ Related Articles
 * * *](https://www.facebook.com/help/337995452911154/?helpref=related_articles)
 
 [Where can I learn more about copyright?](https://www.facebook.com/help/1796523567227660/?helpref=related_articles)
+
+Other ways to get help
+----------------------
+
+Chat with Meta AI support assistant
+
+Resolve issues, make changes and get support in real time
 
 - - -
 
@@ -2168,6 +2183,14 @@ Unintentional actions can still violate copyright on Facebook
 
 Copy link
 
+What is Facebook copyright infringement?
+
+What is fair use on Facebook?
+
+What is a copyright violation?
+
+I have a different question
+
 It's possible to infringe someone else's copyright, even if you don't intend to do so. In most cases, you shouldn’t use someone else’s copyrighted work if you don’t have permission. Posting content that facilitates copyright infringement through unauthorized devices or services is also not allowed on Facebook.
 
 Keep in mind that your use of someone else’s content may infringe their copyright or facilitate copyright infringement, even if you:
@@ -2218,6 +2241,13 @@ Related Articles
 
 [What information you need to include in a copyright report to Meta](https://www.facebook.com/help/231463960277847/?helpref=related_articles)
 
+Other ways to get help
+----------------------
+
+Chat with Meta AI support assistant
+
+Resolve issues, make changes and get support in real time
+
 - - -
 
 *   [Policies](https://www.facebook.com/help/463972400461409/?helpref=breadcrumb)
@@ -2255,7 +2285,7 @@ Related Articles
 
 [Ask to edit or remove a video you were in as a minor (Utah only)](https://www.facebook.com/help/1030666849167835/?helpref=related_articles)
 
-[How to post or edit a video on your Facebook Page](https://www.facebook.com/help/569371393126980/?helpref=related_articles)
+[Settings recommended to use when adding an edited video to Facebook](https://www.facebook.com/help/1041366099316573/?helpref=related_articles)
 
 Related Articles
 
@@ -2275,7 +2305,7 @@ Related Articles
 
 * * *](https://www.facebook.com/help/1030666849167835/?helpref=related_articles)
 
-[How to post or edit a video on your Facebook Page](https://www.facebook.com/help/569371393126980/?helpref=related_articles)
+[Settings recommended to use when adding an edited video to Facebook](https://www.facebook.com/help/1041366099316573/?helpref=related_articles)
 
 Other ways to get help
 ----------------------
