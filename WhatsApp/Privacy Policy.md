@@ -87,7 +87,7 @@ We use information we have (subject to choices you make and applicable law) to o
 *   **Safety, Security, And Integrity**. Safety, security, and integrity are an integral part of our Services. We use information we have to verify accounts and activity; combat harmful conduct; protect users against bad experiences and spam; and promote safety, security, and integrity on and off our Services, such as by investigating suspicious activity or violations of our Terms and policies, and to ensure our Services are being used legally. Please see the [Law, Our Rights and Protection](#privacy-policy-law-our-rights-and-protection) section below for more information.
 *   **Communications About Our Services And** [**The Meta Companies**](https://faq.whatsapp.com/general/security-and-privacy/the-facebook-companies). We use information we have to communicate with you about our Services and let you know about our terms, policies, and other important updates. We may provide you marketing for our Services and those of the [Meta Companies](https://faq.whatsapp.com/general/security-and-privacy/the-facebook-companies).
 
-*   **No Third-Party Banner Ads**. We still do not allow third-party banner ads on our Services. We have no intention to introduce them, but if we ever do, we will update this Privacy Policy.
+*   **No Third-Party Banner Ads**. We still do not allow third-party banner ads on our Services. We have no intention to introduce them, but you may see other types of ads in Status and Channels.
 
 *   **Business Interactions**. We enable you and third parties, like businesses, to communicate and interact with each other using our Services, such as [Catalogs](https://faq.whatsapp.com/general/account-and-profile/about-catalog) for businesses on WhatsApp through which you can browse products and services and place orders. Businesses may send you transaction, appointment, and shipping notifications; product and service updates; and marketing. For example, you may receive flight status information for upcoming travel, a receipt for something you purchased, or a notification when a delivery will be made. Messages you receive from a business could include an offer for something that might interest you. We do not want you to have a spammy experience; as with all of your messages, you can manage these communications, and we will honor the choices you make.
 
@@ -150,6 +150,8 @@ We may amend or update our Privacy Policy. We will provide you notice of amendme
 ### 
 
 Contact Us
+
+The Data Protection Officer for WhatsApp can be contacted [here](https://www.whatsapp.com/contact/forms/286089946684682).
 
 If you have questions or issues about our Privacy Policy, please [contact us](https://www.whatsapp.com/contact/forms/915483389072145).
 
@@ -385,6 +387,8 @@ When you use face and hand effects, we may process information from images of ot
 ### **WhatsApp Channels Supplemental Privacy Policy**
 
 Effective January 21, 2025
+
+For users who have agreed to the Supplemental Terms of Service for Status and Channels, then the [WhatsApp Status and Channels Supplemental Privacy Policy](http://www.whatsapp.com/legal/statusandchannels-privacy-policy) replaces this WhatsApp Channels Supplemental Privacy Policy, and covers your use of Status and Channels.
 
 This WhatsApp Channels Supplemental Privacy Policy helps explain our information practices when you use WhatsApp Channels (“Channels”). When we say “WhatsApp”, “our”, “we” or “us”, we are referring to WhatsApp LLC.
 
@@ -678,7 +682,7 @@ We use information we have (subject to choices you make and applicable law) to o
 *   **Safety, Security, And Integrity**. Safety, security, and integrity are an integral part of our Services. We use information we have to verify accounts and activity; combat harmful conduct; protect users against bad experiences and spam; and promote safety, security, and integrity on and off our Services, such as by investigating suspicious activity or violations of our Terms and policies, and to ensure our Services are being used legally. Please see the [Law, Our Rights and Protection](#privacy-policy-law-our-rights-and-protection) section below for more information.
 *   **Communications About Our Services And** [**The Meta Companies**](https://faq.whatsapp.com/general/security-and-privacy/the-facebook-companies). We use information we have to communicate with you about our Services and let you know about our terms, policies, and other important updates. We may provide you marketing for our Services and those of the [Meta Companies](https://faq.whatsapp.com/general/security-and-privacy/the-facebook-companies).
 
-*   **No Third-Party Banner Ads**. We still do not allow third-party banner ads on our Services. We have no intention to introduce them, but if we ever do, we will update this Privacy Policy.
+*   **No Third-Party Banner Ads**. We still do not allow third-party banner ads on our Services. We have no intention to introduce them, but you may see other types of ads in Status and Channels.
 
 *   **Business Interactions**. We enable you and third parties, like businesses, to communicate and interact with each other using our Services, such as [Catalogs](https://faq.whatsapp.com/general/account-and-profile/about-catalog) for businesses on WhatsApp through which you can browse products and services and place orders. Businesses may send you transaction, appointment, and shipping notifications; product and service updates; and marketing. For example, you may receive flight status information for upcoming travel, a receipt for something you purchased, or a notification when a delivery will be made. Messages you receive from a business could include an offer for something that might interest you. We do not want you to have a spammy experience; as with all of your messages, you can manage these communications, and we will honor the choices you make.
 
@@ -741,6 +745,8 @@ We may amend or update our Privacy Policy. We will provide you notice of amendme
 ### 
 
 Contact Us
+
+The Data Protection Officer for WhatsApp can be contacted [here](https://www.whatsapp.com/contact/forms/286089946684682).
 
 If you have questions or issues about our Privacy Policy, please [contact us](https://www.whatsapp.com/contact/forms/915483389072145).
 
