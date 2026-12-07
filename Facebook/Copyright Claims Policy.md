@@ -196,14 +196,6 @@ What is trademark infringement?
 
 Copy link
 
-What is trademark infringement?
-
-What is likelihood of confusion?
-
-What is trademark dilution?
-
-I have a different question
-
 Generally, trademark infringement occurs when all three of the following requirements are met:
 
 1.  A company or person uses a trademark owner’s trademark (or similar trademark) without permission
@@ -253,13 +245,6 @@ Related Articles
 * * *](https://www.facebook.com/help/507663689427413/?helpref=related_articles)
 
 [What’s the difference between copyright and trademark?](https://www.facebook.com/help/339026683156879/?helpref=related_articles)
-
-Other ways to get help
-----------------------
-
-Chat with Meta AI support assistant
-
-Resolve issues, make changes and get support in real time
 
 - - -
 
