@@ -958,11 +958,13 @@ About reports for infringement for someone else's IP on Facebook
 
 Copy link
 
-How do I report Facebook IP infringement?
+Report a copyright infringement
 
-What is Facebook copyright infringement?
+Report a trademark infringement
 
-What is Facebook trademark infringement?
+Who can report IP infringement?
+
+How do I notify rights owners?
 
 I have a different question
 
@@ -1084,13 +1086,13 @@ What to do before you report IP infringement on Facebook
 
 Copy link
 
-What is intellectual property?
+Report copyright infringement
 
-What is copyright infringement?
-
-What is trademark infringement?
+Report trademark infringement
 
 What is fair use?
+
+What happens if I report falsely?
 
 I have a different question
 
@@ -1804,11 +1806,13 @@ How do you know if you own the copyright in a work
 
 Copy link
 
-What is copyright ownership?
+Do I own this copyright?
 
-What is an original work?
+Copyright for employer work
 
-What if I appear in a photo?
+Copyright for photos
+
+Who owns a video copyright?
 
 I have a different question
 
@@ -2002,13 +2006,13 @@ How to avoid copyright infringement when you post on Facebook
 
 Copy link
 
-What is Facebook copyright law?
+Avoid copyright infringement
 
-How do I get permission to post?
+Get permission for content
 
-What is Facebook fair use?
+What is fair use?
 
-What is public domain content?
+My post was flagged
 
 I have a different question
 
@@ -2258,13 +2262,13 @@ What to do if your Facebook video was removed immediately
 
 Copy link
 
-What is Facebook copyright content?
+My video was removed
 
-What happens to removed Facebook videos?
+I didn't get removal email
 
-How do I appeal Facebook video removal?
+Confirm rights to copyrighted content
 
-What are Facebook notification settings?
+Appeal a video removal
 
 I have a different question
 
@@ -2352,13 +2356,13 @@ Facebook Lite App Help
 
 More
 
-What happens to removed content?
+Appeal copyright removal
 
-How do I appeal removed content?
+File DMCA counter-notification
 
-How do I contact the rights owner?
+Contact the rights owner
 
-What is intellectual property infringement?
+Who reported my content?
 
 I have a different question
 
