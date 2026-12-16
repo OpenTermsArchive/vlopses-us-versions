@@ -196,13 +196,13 @@ Instagram Partner Monetization Policies
 
 Copy link
 
-How do Instagram monetization policies work?
+How does Instagram monetization eligibility work?
 
-How do I monetize on Instagram?
+How do I follow Instagram Partner Monetization Policies?
 
-What are Instagram content policies?
+What are Instagram Content Monetization Policies?
 
-How do Instagram payment terms work?
+How do I check monetization status on Instagram?
 
 I have a different question
 
