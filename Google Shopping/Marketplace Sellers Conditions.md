@@ -6018,8 +6018,6 @@ You’re also required to:
 
 **Note**: Ads doesn’t support IP and timestamp matching in the EEA, UK, or Switzerland. Exclude IP sharing for these regions, ensure transparent data collection disclosures, and secure all legally required consent. 
 
-* * *
-
 Updating Customer Match lists
 -----------------------------
 
