@@ -2289,9 +2289,9 @@ Related Articles
 
 [How Facebook determines which videos are For You](https://www.facebook.com/help/1202019566532169/?helpref=related_articles)
 
-[Ask to edit or remove a video you were in as a minor (Utah only)](https://www.facebook.com/help/1030666849167835/?helpref=related_articles)
-
 [Settings recommended to use when adding an edited video to Facebook](https://www.facebook.com/help/1041366099316573/?helpref=related_articles)
+
+[What to do if Facebook didn't remove content you reported](https://www.facebook.com/help/134552198624586/?helpref=related_articles)
 
 Related Articles
 
@@ -2307,11 +2307,11 @@ Related Articles
 
 * * *](https://www.facebook.com/help/1202019566532169/?helpref=related_articles)
 
-[Ask to edit or remove a video you were in as a minor (Utah only)
+[Settings recommended to use when adding an edited video to Facebook
 
-* * *](https://www.facebook.com/help/1030666849167835/?helpref=related_articles)
+* * *](https://www.facebook.com/help/1041366099316573/?helpref=related_articles)
 
-[Settings recommended to use when adding an edited video to Facebook](https://www.facebook.com/help/1041366099316573/?helpref=related_articles)
+[What to do if Facebook didn't remove content you reported](https://www.facebook.com/help/134552198624586/?helpref=related_articles)
 
 Other ways to get help
 ----------------------
