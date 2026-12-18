@@ -13,7 +13,7 @@ For example:
 
 D\*\*\*he
 
-I have ordered my precious baby girl close to 20 outfits and shoes, colurs, hats and I can honestly say so far I am 100% satisfied with everything!!!!! I am so glad I found this app!! everything is cheap priced but great products and not cheap made!!! I was so excited to get her things!!! and I love my things I've purchased for me also!!!!
+I bought these outfits for my dogs. The first one has a cute pink and white pattern that my poodle wears for special occasions. The second one has a simple white bow for a more casual look. The third is a red ladybug costume for my poodle that's perfect for Halloween. They are all easy to put on and my dogs seem comfortable wearing them.
 
 How we keep reviews trustworthy and useful?
 
