@@ -4,7 +4,7 @@ We hope you love what you've ordered! But just in case you're not 100% satisfied
 
 For certain products sold by third-party sellers, the return window may be longer or shorter. Please check the product detail page for information about the return window before placing an order. After placing an order, you can find information about the return window for the product in your order history.
 
-Your return is also subject to the Fair Use Policy. (See our [SHEIN Fair Use Returns Policy](javascript:;).)
+Your return is also subject to the Fair Use Policy. (See our [SHEIN Fair Use Returns Policy](https://us.shein.com/fair-use-policy-a-3915.html).)
 
 Table of Contents
 
@@ -76,7 +76,7 @@ Return Methods and Return Fees
 
 | Return Method | Return Documentation | Printer Required | Return Fees |
 | --- | --- | --- | --- |
-| Happy Returns  <br>Store drop-off | QR Code | No  | Returns are free for your first return of one or more eligible items from any order within the voluntary return period, but are subject to our Fair Use Policy (see our [SHEIN Fair Use Returns Policy](javascript:;)).<br><br>For the second and any subsequent returns from the same order, a shipping fee of **6.99 USD** will be deducted from your refund. |
+| Happy Returns  <br>Store drop-off | QR Code | No  | Returns are free for your first return of one or more eligible items from any order within the voluntary return period, but are subject to our Fair Use Policy (see our [SHEIN Fair Use Returns Policy](https://us.shein.com/fair-use-policy-a-3915.html)).<br><br>For the second and any subsequent returns from the same order, a shipping fee of **6.99 USD** will be deducted from your refund. |
 | USPS<br><br>Store drop-off | QR Code | No  |
 | USPS<br><br>Store drop-off | Return Label | Yes |
 | Self-Return | Depends on your logistics provider |     | Use any logistics company convenient for you to send the package to our return address. You need to pay the return fee directly to your logistics provider. Under certain conditions, the return shipping cost may be eligible for reimbursement. |
@@ -127,7 +127,7 @@ Refunds
 
 | Return Shipment | Return Receipt | Warehouse QC | SHEIN Refund | Financial Institution Process Time |
 | --- | --- | --- | --- | --- |
-| 5-7 days |     | 5-7 days | 1 day | It usually takes 1-10 business days, depending on your financial institution.<br><br>[Click here for details](javascript:;) |
+| 5-7 days |     | 5-7 days | 1 day | It usually takes 1-10 business days, depending on your financial institution.<br><br>[Click here for details](https://us.shein.com/refund-a-1703.html) |
 
 ● The refund will be issued to the original payment method or your SHEIN Wallet, per your request.
 
@@ -137,4 +137,4 @@ Refunds
 
 **NOTE: The original shipping fee, if any, is non-refundable.**
 
-**You can click [here](javascript:;) to learn more about the Refund Policy.**
+**You can click [here](https://us.shein.com/refund-a-1703.html) to learn more about the Refund Policy.**
