@@ -134,7 +134,8 @@ Tagged in
 Related articles
 ----------------
 
-*   [Download your data](https://www.linkedin.com/help/linkedin/answer/a1339364)
+*   [LinkedIn public profile visibility](https://www.linkedin.com/help/linkedin/answer/a518980)
+*   [Off-LinkedIn visibility](https://www.linkedin.com/help/linkedin/answer/a1340507)
 
 - - -
 
