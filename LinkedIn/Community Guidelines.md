@@ -134,8 +134,9 @@ Tagged in
 Related articles
 ----------------
 
+*   [Data from others: LinkedIn Insight Tag and Website Actions](https://www.linkedin.com/help/linkedin/answer/a7155497)
+*   [How LinkedIn uses data from others for ads](https://www.linkedin.com/help/linkedin/answer/a7157083)
 *   [LinkedIn public profile visibility](https://www.linkedin.com/help/linkedin/answer/a518980)
-*   [Off-LinkedIn visibility](https://www.linkedin.com/help/linkedin/answer/a1340507)
 
 - - -
 
