@@ -131,7 +131,7 @@ Refunds
 
 ● The refund will be issued to the original payment method or your SHEIN Wallet, per your request.
 
-● To ensure a smooth and timely refund process, please make sure that the item(s) you are returning match(es) the details listed on your SHEIN return request. Returned items must be shipped using the correct Return Label or QR Code. Any discrepancies may cause delays or prevent us from being able to process your return.
+● To ensure a smooth and timely refund process, please make sure that the item(s) you are returning match(es) the details listed on your SHEIN return request and are shipped using the correct Return Label or QR Code. Any discrepancies may cause delays or prevent us from being able to process your return. If the item(s) received by our warehouse do not match your return request, we may adjust your refund amount accordingly.
 
 ● If you receive a faulty or damaged item, please contact Customer Service within 90 days from the order date. We will investigate the issue and provide a suitable solution, including a refund if applicable.
 
