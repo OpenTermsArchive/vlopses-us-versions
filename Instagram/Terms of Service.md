@@ -3,7 +3,15 @@ Terms of Use
 
 Copy link
 
-We sent a notification in error about a Terms update. There are no changes to the current Terms, and they still apply.
+What is the Instagram Service?
+
+How is Instagram funded?
+
+What is the Instagram Privacy Policy?
+
+What are Instagram Terms of Use?
+
+I have a different question
 
 Welcome to Instagram!  
   
