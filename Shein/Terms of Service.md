@@ -435,7 +435,7 @@ TO THE FULLEST EXTENT PERMITTED BY LAW, SHEIN HEREBY EXCLUDES AND DISCLAIMS ALL 
 
 **15.1 Notice Requirements**
 
-As we ask others to respect our intellectual property rights, we respect the intellectual property rights of others. If you believe that material located on or linked to by the Services violates your copyright, trademark, or other intellectual property rights, please submit your complaint through our online intellectual property complaint portal. Alternatively, you may send a notice of claimed infringement to us\_legal@sheingroup.com with the subject “Takedown Request.” Any such notice must include the following information:
+As we ask others to respect our intellectual property rights, we respect the intellectual property rights of others. If you believe that material located on or linked to by the Services violates your copyright, trademark, or other intellectual property rights, please submit your complaint through our online intellectual property complaint portal. Alternatively, you may send a notice of claimed infringement to ip@sheingroup.com with the subject “Takedown Request.” Any such notice must include the following information:
 
 *   A physical or electronic signature of a person authorized to act on behalf of the owner of the intellectual property right that has been allegedly infringed.
 *   Identification of intellectual property being infringed, including, if any, the corresponding registration number and corresponding country of registration.
