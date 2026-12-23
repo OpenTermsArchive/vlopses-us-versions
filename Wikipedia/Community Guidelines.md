@@ -133,8 +133,6 @@ From mediawiki.org
 | [FAQ](https://www.mediawiki.org/wiki/Special:MyLanguage/Code_of_Conduct/FAQ "Special:MyLanguage/Code of Conduct/FAQ")[](https://www.mediawiki.org/wiki/Code_of_Conduct/FAQ "Code of Conduct/FAQ") |
 | [v](https://www.mediawiki.org/wiki/Template:Code_of_Conduct "Template:Code of Conduct") **·** [d](https://www.mediawiki.org/wiki/Template_talk:Code_of_Conduct) **·** [e](https://www.mediawiki.org/w/index.php?title=Template:Code_of_Conduct&action=edit) |
 
-**TemplateStyles' `src` attribute must not be empty.**
-
 |     |     |
 | --- | --- |
 | ![](//thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/OOjs_UI_icon_check-constructive.svg/40px-OOjs_UI_icon_check-constructive.svg.png?utm_source=www.mediawiki.org&utm_campaign=parser&utm_content=thumbnail) | This page documents a community policy for Wikimedia technical spaces. |
