@@ -2652,13 +2652,13 @@ What to include in a copyright report to Meta
 
 Copy link
 
-What information do I need?
+Report copyright infringement
 
-How do I submit a copyright report?
+What information is needed?
 
-What happens after I report?
+Who sees my report information?
 
-What is copyright infringement?
+I can't find the URL
 
 I have a different question
 
