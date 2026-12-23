@@ -1,8 +1,8 @@
 1.  [Legal](https://legal.x.com/en)/
-2.  ‎\>x<‎ Privacy Policy
+2.  ‎\>x<‎‎ Privacy Policy
 
-‎\>x<‎ Privacy Policy
-=====================
+‎\>x<‎‎ Privacy Policy
+======================
 
 Effective: January 15, 2026
 
@@ -13,7 +13,7 @@ Table of contents
 *   [Before you scroll, read this](#before-you-scroll-read-this)
 *   [1\. Information We Collect](#1-information-we-collect)
 *   [1.1 Information you provide us](#1-1-information-you-provide-us)
-*   [1.2 Information we collect when you use ‎\>x<‎](#1-2-information-we-collect-when-you-use-x)
+*   [1.2 Information we collect when you use ‎\>x<‎‎](#1-2-information-we-collect-when-you-use-x)
 *   [1.3 Information we receive from third parties](#1-3-information-we-receive-from-third-parties)
 *   [2\. How We Use Information](#2-how-we-use-information)
 *   [2.1 Operate, improve, and personalize our services](#2-1-operate-improve-and-personalize-our-services)
@@ -35,11 +35,11 @@ Table of contents
 *   [5.4 Authorized agent requests](#5-4-authorized-agent-requests)
 *   [6\. Your Rights And Ours](#6-your-rights-and-ours)
 *   [6.1 We have specific legal bases to use your information](#6-1-we-have-specific-legal-bases-to-use-your-information)
-*   [6.2 We move your data to make ‎\>x<‎ work for you](#6-2-we-move-your-data-to-make-x-work-for-you)
-*   [7\. ‎\>x<‎'s Audience](#7-x-s-audience)
+*   [6.2 We move your data to make ‎\>x<‎‎ work for you](#6-2-we-move-your-data-to-make-x-work-for-you)
+*   [7\. ‎\>x<‎‎'s Audience](#7-x-s-audience)
 *   [8\. Changes To This Privacy Policy](#8-changes-to-this-privacy-policy)
 *   [9\. General](#9-general)
-*   [10\. How To Contact ‎\>x<‎](#10-how-to-contact-x)
+*   [10\. How To Contact ‎\>x<‎‎](#10-how-to-contact-x)
 
 ### Before you scroll, read this
 
@@ -49,7 +49,7 @@ With that in mind, we’ve written our Privacy Policy as simply as possible to e
 
 So if you skip reading every word of the Privacy Policy, at least know this:
 
-###### ‎\>x<‎ is a public platform
+###### ‎\>x<‎‎ is a public platform
 
 [**Learn what’s viewable & searchable**](#chapter3)
 
@@ -62,7 +62,7 @@ about you
 
 [**Learn about affiliates**](https://help.x.com/rules-and-policies/x-services-and-corporate-affiliates)
 
-###### We use your data to make ‎\>x<‎ better
+###### We use your data to make ‎\>x<‎‎ better
 
 [**Learn how we make your info work**](#chapter2)
 
@@ -89,7 +89,7 @@ To use some of our products and services you need to have an account, and to cre
 *   **Biometric information.** Based on your consent, we may collect and use your biometric information for safety, security, and identification purposes.
 *   **Job applications / recommendations.** We may collect and use your personal information (such as your biographical information, employment history, educational history, employment preferences, skills and abilities, and job search activity and engagement, in addition to the information we already collect as disclosed in the “Information we collect when you use X” section of our Privacy Policy below) to recommend potential jobs to you, to share with potential employers when you apply for a job, to enable connections for professional opportunities, and to show you more relevant advertising.
 
-##### 1.2 Information we collect when you use ‎\>x<‎
+##### 1.2 Information we collect when you use ‎\>x<‎‎
 
 When you use our services, we collect information about how you use our products and services. We use that information to provide you with products and services, to help keep X more secure and respectful for everyone, and more relevant to you.
 
@@ -264,7 +264,7 @@ We provide X to people all over the world and provide many of the same privacy t
 
 X has carefully considered the legal reasons it is permitted to collect, use, share and otherwise process your information. If you want to dig in to learn more and better understand the nuances, we’d encourage you to check out [this additional information about data processing](https://help.x.com/rules-and-policies/data-processing-legal-bases). And no, we don’t sell your personal information. 
 
-##### 6.2 We move your data to make ‎\>x<‎ work for you
+##### 6.2 We move your data to make ‎\>x<‎‎ work for you
 
 Just as you use X to seamlessly participate in global conversations with people in countries all over the world, X must move information across borders and to different countries around the world to support the safe and reliable service you depend on. For example, if you live in Europe and are having a conversation with someone in the United States, information has to move between those countries to provide that experience – it’s what you expect from us.
 
@@ -272,7 +272,7 @@ We also use data centers and cloud providers, and engage [our affiliates](https:
 
 X is a [participant](https://www.dataprivacyframework.gov/list) in the EU-US Data Privacy Framework (DPF), the Swiss-US DPF and the UK Extension to the EU-US DPF. X complies with the DPF Principles for all its processing of personal data received from the European Union, Switzerland and the UK, in reliance on the EU-US DPF, Swiss-US DPF and UK Extension to the EU-US DPF, respectively. If you have an inquiry or complaint related to our participation in the DPF, please contact us [here](https://help.x.com/forms/privacy). As part of our participation in the DPF, if you have a dispute with us about our adherence to the DPF Principles, we will seek to resolve it through our internal complaint resolution process, alternatively through the US-based independent dispute resolution body [JAMS](https://www.jamsadr.com/DPF-Dispute-Resolution), and under certain conditions, through the DPF Arbitration Process following the procedures and subject to the conditions described in [Annex 1](https://www.dataprivacyframework.gov/framework-article/ANNEX-I-introduction) to the DPF Principles. DPF participants are subject to the investigatory and enforcement powers of the US Federal Trade Commission and other authorized statutory bodies. Under certain circumstances, participants may be liable for the transfer of personal data from the EU, Switzerland and the UK to third parties outside the EU, Switzerland and the UK. Learn more about the EU-US DPF, the Swiss-US DPF and the UK Extension to the EU-US DPF [here](https://www.dataprivacyframework.gov/s/).
 
-### 7\. ‎\>x<‎'s Audience
+### 7\. ‎\>x<‎‎'s Audience
 
 ### 8\. Changes To This Privacy Policy
 
@@ -284,7 +284,7 @@ If we do revise this Privacy Policy and make changes that are determined by us t
 
 The X Privacy Policy is written in English but is made available in multiple languages through translations. X strives to make the translations as accurate as possible to the original English version. However, in case of any discrepancies or inconsistencies, the English language version of the X Privacy Policy shall take precedence. You acknowledge that English shall be the language of reference for interpreting and constructing the terms of the X Privacy Policy. 
 
-### 10\. How To Contact ‎\>x<‎
+### 10\. How To Contact ‎\>x<‎‎
 
 We want to hear from you if you have thoughts or questions about this Privacy Policy. You can contact us via our [Privacy Policy Inquiries](https://help.x.com/forms/privacy) page or by writing to us at the appropriate address below. Information about our handling of California Consumer Privacy Act (CCPA) requests is available [here](https://privacy.x.com/en/ccpa). Information about our handling of “Consumer Health Data” and associated requests as defined under Washington State’s My Health My Data Act and other similar state laws is available [here](https://privacy.x.com/for-our-users/x-consumer-health-data-policy). For Oregon residents, more information about our handling of personal information described in this Privacy Policy and associated requests and appeals under Oregon’s Consumer Privacy Act (OCPA) is available [here](https://privacy.x.com/for-our-users/ocpa).
 
@@ -324,7 +324,7 @@ If you wish to raise a concern about our [data processing practices](https://hel
 *   [Before you scroll, read this](#before-you-scroll-read-this)
 *   [1\. Information We Collect](#1-information-we-collect)
 *   [1.1 Information you provide us](#1-1-information-you-provide-us)
-*   [1.2 Information we collect when you use ‎\>x<‎](#1-2-information-we-collect-when-you-use-x)
+*   [1.2 Information we collect when you use ‎\>x<‎‎](#1-2-information-we-collect-when-you-use-x)
 *   [1.3 Information we receive from third parties](#1-3-information-we-receive-from-third-parties)
 *   [2\. How We Use Information](#2-how-we-use-information)
 *   [2.1 Operate, improve, and personalize our services](#2-1-operate-improve-and-personalize-our-services)
@@ -346,13 +346,13 @@ If you wish to raise a concern about our [data processing practices](https://hel
 *   [5.4 Authorized agent requests](#5-4-authorized-agent-requests)
 *   [6\. Your Rights And Ours](#6-your-rights-and-ours)
 *   [6.1 We have specific legal bases to use your information](#6-1-we-have-specific-legal-bases-to-use-your-information)
-*   [6.2 We move your data to make ‎\>x<‎ work for you](#6-2-we-move-your-data-to-make-x-work-for-you)
-*   [7\. ‎\>x<‎'s Audience](#7-x-s-audience)
+*   [6.2 We move your data to make ‎\>x<‎‎ work for you](#6-2-we-move-your-data-to-make-x-work-for-you)
+*   [7\. ‎\>x<‎‎'s Audience](#7-x-s-audience)
 *   [8\. Changes To This Privacy Policy](#8-changes-to-this-privacy-policy)
 *   [9\. General](#9-general)
-*   [10\. How To Contact ‎\>x<‎](#10-how-to-contact-x)
+*   [10\. How To Contact ‎\>x<‎‎](#10-how-to-contact-x)
 
-© 2026 ‎\>x<‎ Corp.
+© 2026 ‎\>x<‎‎ Corp.
 
 Your privacy choices
 
@@ -360,18 +360,18 @@ Theme
 
 English
 
-###### ‎\>x<‎ Platform
+###### ‎\>x<‎‎ Platform
 
-*   [‎\>x<‎.com](https://x.com/)
+*   [‎\>x<‎‎.com](https://x.com/)
 *   [Status](https://docs.x.com/status)
 *   [Accessibility](https://help.x.com/resources/accessibility)
 *   [Embed a post](https://publish.x.com/)
 *   [Privacy center](https://privacy.x.com/)
 *   [Transparency center](https://transparency.x.com/)
-*   [Download the ‎\>x<‎ app](https://x.com/download)
+*   [Download the ‎\>x<‎‎ app](https://x.com/download)
 *   [Try Grok.com](https://grok.com/)
 
-###### ‎\>x<‎ Corp
+###### ‎\>x<‎‎ Corp
 
 *   [About the company](https://about.x.com/)
 *   [Company news](https://blog.x.com/)
@@ -382,7 +382,7 @@ English
 ###### Help
 
 *   [Help Center](https://help.x.com/en/business-and-advertising)
-*   [Using ‎\>x<‎](https://help.x.com/using-x)
+*   [Using ‎\>x<‎‎](https://help.x.com/using-x)
 *   [Managing your account](https://help.x.com/managing-your-account)
 *   [Rules and policies](https://help.x.com/rules-and-policies)
 *   [Contact us](https://help.x.com/forms)
@@ -399,7 +399,7 @@ English
 ###### Business resources
 
 *   [Advertise](https://ads.x.com/)
-*   [‎\>x<‎ for business](https://business.x.com/)
+*   [‎\>x<‎‎ for business](https://business.x.com/)
 *   [Resources and guides](https://business.x.com/resources)
 *   [1-833-GET-XADS](tel:+18334389237)
 
