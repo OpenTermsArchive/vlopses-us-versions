@@ -18,9 +18,9 @@ What is Facebook copyright?
 
 What is Facebook trademark?
 
-How do I report copyright violations?
+How do I report copyright violation?
 
-How do I report trademark violations?
+How do I report trademark violation?
 
 I have a different question
 
@@ -131,6 +131,8 @@ What is a trademark?
 What do trademarks protect?
 
 How do trademarks work?
+
+How do I report a trademark violation?
 
 I have a different question
 
@@ -337,7 +339,9 @@ What is a trademark registration?
 
 What is a business registration?
 
-What is the USPTO?
+How do I register a trademark?
+
+How do I register a business?
 
 I have a different question
 
@@ -2650,7 +2654,7 @@ What information is needed?
 
 Who sees my report information?
 
-I can't find the URL
+How do I find content URLs?
 
 I have a different question
 
@@ -2790,11 +2794,13 @@ What happens when you submit a copyright report to Meta
 
 Copy link
 
-What happens after a copyright report?
+What happens to my copyright report?
 
-What information is shared?
+What is a copyright report number?
 
-How do I respond to Meta?
+What information does Meta share?
+
+How do I respond to Meta about a report?
 
 I have a different question
 
